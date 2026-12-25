@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path name="easypdf_saved" path="easypdf_saved/" />
+    <cache-path name="easypdf_share" path="share/" />
+    <cache-path name="easypdf_camera" path="camera/" />
+</paths>

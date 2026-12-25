@@ -1,0 +1,6 @@
+{
+  "name": "EasyPDF",
+  "description": "On-device photo and signature resizer for IBPS, UPSC, and SSC exam portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

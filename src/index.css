@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Accent Colors from Stitch Design */
+  --color-brand-blue: #1a56db;
+  --color-brand-crimson: #e12d48;
+  --color-brand-navy: #16337a;
+  --color-brand-teal: #0d9488;
+  --color-accent-orange: #c2410c;
+  --color-on-accent-orange: #ffffff;
+  --color-accent-orange-hover: #9a3412;
+  --color-accent-orange-soft: #fff7ed;
+
+  /* Light Palette Tokens */
+  --color-light-primary: #003fb1;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #1a56db;
+  --color-light-on-primary-container: #d4dcff;
+  --color-light-secondary: #ba0230;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #de2a46;
+  --color-light-on-secondary-container: #fffbff;
+  --color-light-tertiary: #00544c;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #006e65;
+  --color-light-on-tertiary-container: #84f0e2;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-success: #006e2d;
+  --color-light-on-success: #ffffff;
+  --color-light-success-container: #7ffc97;
+  --color-light-on-success-container: #002109;
+  --color-light-background: #f8f9ff;
+  --color-light-on-background: #0b1c30;
+  --color-light-surface: #f8f9ff;
+  --color-light-surface-dim: #cbdbf5;
+  --color-light-surface-bright: #f8f9ff;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #eff4ff;
+  --color-light-surface-container: #e5eeff;
+  --color-light-surface-container-high: #dce9ff;
+  --color-light-surface-container-highest: #d3e4fe;
+  --color-light-on-surface: #0b1c30;
+  --color-light-surface-variant: #dfe1f3;
+  --color-light-on-surface-variant: #434654;
+  --color-light-outline: #737686;
+  --color-light-outline-variant: #c3c5d7;
+  --color-light-inverse-surface: #213145;
+  --color-light-inverse-on-surface: #eaf1ff;
+  --color-light-inverse-primary: #b5c4ff;
+
+  /* Typography Families */
+  --font-display: "Alatsi", sans-serif;
+  --font-headline: "Alatsi", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  /* Type Scale */
+  --text-display-lg: 40px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 32px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg: 34px;
+  --text-headline-lg--line-height: 40px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg-mobile: 24px;
+  --text-headline-lg-mobile--line-height: 30px;
+  --text-headline-lg-mobile--letter-spacing: -0.2px;
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 28px;
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.25px;
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+
+  /* Spacing Scale */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  /* Border Radii */
+  --radius-sm: 6px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Motion Tokens */
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+  --duration-state-change: 120ms;
+  --duration-surface-enter: 240ms;
+  --duration-surface-exit: 160ms;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f8f9ff;
+    color: #0b1c30;
+    font-family: "Instrument Sans", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom accessible range sliders */
+  input[type="range"].easypdf-range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 9999px;
+    background: #dce9ff;
+    outline: none;
+    cursor: pointer;
+  }
+
+  input[type="range"].easypdf-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 9999px;
+    background: #c2410c;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 4px rgba(11, 28, 48, 0.25);
+    transition: transform 120ms ease-out;
+  }
+
+  input[type="range"].easypdf-range::-webkit-slider-thumb:hover {
+    transform: scale(1.08);
+  }
+
+  input[type="range"].easypdf-range::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 9999px;
+    background: #c2410c;
+    border: 2px solid #ffffff;
+    box-shadow: 0 1px 4px rgba(11, 28, 48, 0.25);
+    transition: transform 120ms ease-out;
+  }
+
+  input[type="range"].easypdf-range:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.35);
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(8px, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
